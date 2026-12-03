@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {"name": "Sahibinden iPhone XR", "url": "https://www.sahibinden.com/arama?query_text=iphone+xr&sorting=date_desc"},
+    {"name": "Sahibinden iPhone 11", "url": "https://www.sahibinden.com/arama?query_text=iphone+11&sorting=date_desc"},
+    {"name": "Dolap iPhone XR", "url": "https://dolap.com/ara?q=iphone%20xr"},
+    {"name": "Dolap iPhone 11", "url": "https://dolap.com/ara?q=iphone%2011"}
+  ],
+  "models": [
+    {"name": "iPhone XR", "include": ["iphone xr"], "exclude": [], "min_price": 2000, "max_price": 6000},
+    {"name": "iPhone 11", "include": ["iphone 11"], "exclude": ["11 pro", "pro max"], "min_price": 2000, "max_price": 6000}
+  ],
+  "bad_words": [
+    "hasarli", "kilitli", "icloud", "ariza", "bozuk", "kirik", "cikma",
+    "yedek parca", "parca", "hurda", "sadece kutu", "kilif", "panel", "face id calismiyor"
+  ]
+}
